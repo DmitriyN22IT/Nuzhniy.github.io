@@ -49,7 +49,7 @@ img {
       font-family: system-ui, Roboto, Arial, sans-serif;
       font-size: var(--font_size-base);
       color: black;
-
+      background: #ECECEC;
       padding-block: 32px;
     }
 	
