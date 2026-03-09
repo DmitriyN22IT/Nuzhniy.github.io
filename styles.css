@@ -152,7 +152,7 @@ img {
       outline: 3px solid color-mix(in oklab, var(--accent) 60%, white);
       outline-offset: 2px;
     }
-	
+
     .hidden-block img{
       width: 100%;
       height: auto;
@@ -165,7 +165,6 @@ img {
       overflow: hidden;
       opacity: 0;
       transition: max-height .5s ease, opacity .4s ease;
-      background: #FFFFFF;
     }
 	
     .panel-inner{
@@ -279,5 +278,15 @@ img {
   }
 
   }
+
+
+@media (hover:hover) and (pointer:fine){
+  .item:has(> input:not(:checked)):hover > .hidden-block{
+    max-height: 260px;
+    opacity: 1;
+    margin-top: 8px;
+    margin-bottom: 10px;
+  }
+}
 
 }
