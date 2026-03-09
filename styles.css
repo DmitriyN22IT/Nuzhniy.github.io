@@ -271,4 +271,13 @@ img {
     transform: none;
     filter: none;
   }
+
+@media (hover:hover) and (pointer:fine){
+  .item > input:not(:checked) + label:hover .text,
+  .item > input:not(:checked) + label:focus-visible .text{
+    color: color-mix(in oklab, var(--accent) 75%, #000000);
+  }
+
+  }
+
 }
